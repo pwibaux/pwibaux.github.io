@@ -1,0 +1,47 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "!CLAUDE.md"
+    - "!README.md"
+    - "!data.qmd"   # Data page on hold: not published for now
+    - "!cv.qmd"     # the CV tab downloads files/cv_wibaux.pdf directly
+  resources:
+    - files/
+
+website:
+  title: "Pauline Wibaux"
+  description: "Economist working on international trade, trade policy and trade dependencies."
+  site-url: "https://pwibaux.github.io"   # GitHub repository: pwibaux.github.io
+  favicon: assets/img/favicon.svg
+  open-graph: true
+  page-navigation: false
+  navbar:
+    title: "Pauline Wibaux"
+    right:
+      - text: Research
+        href: research.qmd
+      - text: Policy
+        href: policy.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: CV
+        href: files/cv_wibaux.pdf
+      - text: GeoDep
+        href: geodep.qmd
+  page-footer:
+    left: "© 2026 Pauline Wibaux · pauline.wibaux [at] sciencespo.fr"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: [default, assets/styles.scss]
+    toc: false
+    page-layout: article
+    smooth-scroll: true
+    link-external-newwindow: false
+    anchor-sections: false
+    title-block-style: default
+    lang: en
+    include-after-body: assets/cv-download.html

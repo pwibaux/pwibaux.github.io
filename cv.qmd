@@ -1,0 +1,18 @@
+---
+title: "CV"
+description: "Curriculum vitae."
+---
+
+<!-- When an up-to-date PDF is ready: save it as files/cv_wibaux.pdf and replace the link below with files/cv_wibaux.pdf -->
+
+<div class="btn-row">
+<a class="btn-geodep primary" href="https://drive.google.com/file/d/0B5PTnZyH4hxuYm94SHR3QUpBN1U/view?usp=sharing&resourcekey=0-3JgJt1iAo31z4uOVu6XoPg">Download my CV (PDF)</a>
+</div>
+
+## In brief
+
+- **Economist**, International Trade Analysis division, CEPII (IFE)
+- **Research officer**, Research Department, International Monetary Fund
+- **PhD in economics**, Université Paris 1 Panthéon-Sorbonne and Paris School of Economics
+
+See [Research](research.qmd) for publications and [Teaching](teaching.qmd) for courses.

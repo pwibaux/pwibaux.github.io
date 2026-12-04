@@ -1,0 +1,41 @@
+---
+pagetitle: "Pauline Wibaux"
+description: "Economist working on international trade, trade policy and trade dependencies."
+page-layout: full
+body-classes: home
+---
+
+```{=html}
+<div class="home-page">
+  <section class="intro">
+    <div>
+      <div class="name" role="heading" aria-level="1">Pauline Wibaux</div>
+      <p class="role">Economist · IFE (CEPII) · Sciences Po, Paris</p>
+      <div class="rule"></div>
+      <p class="bio">I work on international trade and trade policy, with a focus on the geoeconomics of globalization: trade policy cooperation, European and international trade dependencies, and their impact on the industrial sector. I hold a PhD in economics from Université Paris 1 Panthéon-Sorbonne and the Paris School of Economics, and was previously a research officer at the IMF.</p>
+      <p class="contact-label">Contact</p>
+      <a class="email js-email" data-u="pauline.wibaux" data-d="sciencespo.fr" href="#">pauline.wibaux [at] sciencespo.fr</a>
+    </div>
+    <figure>
+      <img class="portrait" src="assets/img/portrait.jpg" alt="Portrait of Pauline Wibaux" width="800" height="1000">
+    </figure>
+  </section>
+
+  <section class="news">
+    <p class="label">New</p>
+    <ul>
+      <li><a href="https://citp.ac.uk/publications/trade-policy-cooperation-under-the-world-trade-organisation-1995-2019">Trade policy cooperation under the World Trade Organisation, 1995-2019</a>, with Meredith Crowley. CITP Working Paper No. 048, December 2026.</li>
+      <li><a href="geodep.html">GeoDep: a database of trade dependencies</a>, with Kévin Lefebvre. IFE Working Paper No. 2026-16, with an <a href="https://ofce.shinyapps.io/geodep/">interactive explorer</a>.</li>
+    </ul>
+  </section>
+</div>
+
+<script>
+  // Build the email link in the browser, so the address is not in the HTML for scrapers
+  document.querySelectorAll(".js-email").forEach(function (a) {
+    var addr = a.dataset.u + "@" + a.dataset.d;
+    a.href = "mailto:" + addr;
+    a.textContent = addr;
+  });
+</script>
+```

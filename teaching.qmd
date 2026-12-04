@@ -1,0 +1,14 @@
+---
+title: "Teaching"
+description: "Courses taught at Sciences Po, Paris 1 Panthéon-Sorbonne and Paris Dauphine-PSL."
+---
+
+::: {.plain-list}
+- **New challenges in international trade**, Sciences Po Paris, School of Management and Impact, Spring 2026
+- **International Trade and Finance** (undergraduate), Sciences Po Paris, Reims campus, Fall 2024
+- **Transatlantic economic relationships**, Genshagen Trilateral Summer School, August 2024
+- **Economic aspects of globalization** (undergraduate, teaching assistant for Gianluca Santoni), Université Paris Dauphine-PSL, Spring 2024
+- **International Trade and Finance** (undergraduate), Sciences Po Paris, Nancy campus, Fall 2023
+- **International trade** (undergraduate, teaching assistant for Lionel Fontagné), Université Paris 1 Panthéon-Sorbonne, 2016–2020
+- **International monetary relations** (undergraduate, teaching assistant for Agnès Bénassy-Quéré), Université Paris 1 Panthéon-Sorbonne, 2016–2020
+:::

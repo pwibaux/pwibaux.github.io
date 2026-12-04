@@ -1,0 +1,34 @@
+---
+title: "Data"
+description: "GeoDep, a database of trade dependencies for 200 countries."
+---
+
+## GeoDep: a database of trade dependencies
+
+GeoDep identifies, for every country and HS6 product, whether the country depends on its imports (or exports) of that product. A product is an **import dependency** when the country buys it from few suppliers, world supply of the product is itself concentrated, the country imports more than it exports, and these conditions persist over time. Export dependencies are defined in the same way. Because it relies only on trade data (BACI, IFE-CEPII), the method applies to every country and makes dependencies comparable across countries and partners. The database also classifies strategic products (critical raw materials, dual-use goods, health, energy, agrifood).
+
+<div class="btn-row">
+<a class="btn-geodep primary" href="https://ofce.shinyapps.io/geodep/">GeoDep Explorer →</a>
+<a class="btn-geodep" href="https://ife.eco/ofce/wp/2026/16/v0/OFCEWP2026-16.pdf">Working paper (PDF)</a>
+</div>
+
+### Versions
+
+- **IFE version (2026)**: 200 countries, BACI V202601, HS 2022, 2024 data, import and export dependencies. Documented in the working paper below and browsable in the [GeoDep Explorer](https://ofce.shinyapps.io/geodep/), which also offers downloads.
+- **CEPII version (2024)**: import dependencies, 2019–2022, available as CSV and Stata files on the [CEPII database page](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=41). Presented in [*Import dependencies: where does the EU stand?*](https://www.cepii.fr/CEPII/fr/publications/pb/abstract.asp?NoDoc=14223) (CEPII Policy Brief No. 47, 2024).
+
+### How to cite
+
+> Lefebvre, K. and Wibaux, P. (2026). "GeoDep: a database of trade dependencies". IFE Working Paper No. 2026-16. <https://ife.eco/ofce/wp/2026/16/>
+
+```bibtex
+@techreport{lefebvre_wibaux_2026_geodep,
+  author      = {Lefebvre, K{\'e}vin and Wibaux, Pauline},
+  title       = {{GeoDep}: a database of trade dependencies},
+  institution = {IFE},
+  type        = {Working Paper},
+  number      = {2026-16},
+  year        = {2026},
+  url         = {https://ife.eco/ofce/wp/2026/16/}
+}
+```

@@ -1,0 +1,132 @@
+/*-- scss:defaults --*/
+// Sober academic look: white page, serif titles, system sans body, thin rules,
+// one quiet accent (GeoDep petrol). No colour bands, cards or shadows.
+
+$ink:     #303033;
+$muted:   #69696D;
+$line:    #DEDEE0;
+$tile:    #F3F3F4;
+$accent:  #21606E;
+
+$body-bg:    #fff;
+$body-color: $ink;
+$link-color: $ink;
+$font-family-sans-serif: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+$headings-font-family:   Georgia, "Times New Roman", serif;
+$headings-font-weight:   400;
+$font-size-root:   17px;
+$line-height-base: 1.65;
+
+$navbar-bg: #fff;
+$navbar-fg: $muted;
+$navbar-hl: $ink;
+$footer-bg: #fff;
+$footer-fg: $muted;
+
+/*-- scss:rules --*/
+$wrap: 1060px;
+
+body { -webkit-font-smoothing: antialiased; }
+a { text-decoration: underline; text-decoration-color: #C6C6C8; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:hover { color: $accent; text-decoration-color: $accent; }
+a:focus-visible { outline: 2px solid $accent; outline-offset: 4px; }
+
+// --- Navbar (inner pages) ------------------------------------------------------------------
+.navbar { box-shadow: none; border-bottom: 1px solid $line; padding-top: 0.9rem; padding-bottom: 0.9rem; }
+.navbar-brand .navbar-title { font-family: $headings-font-family; font-size: 1.3rem; color: $ink; letter-spacing: -0.02em; }
+.navbar a { text-decoration: none; }
+.navbar .nav-link { font-size: 0.95rem; font-weight: 500; }
+.navbar .nav-link.active { color: $ink; }
+.navbar .nav-link:hover { color: $accent; }
+
+// --- Inner pages ---------------------------------------------------------------------------------
+body:not(.home) .page-columns .content, body:not(.home) main.content { max-width: 50rem; }
+.quarto-title-block .title { font-size: 2.6rem; letter-spacing: -0.04em; line-height: 1.1; margin-top: 1.5rem; }
+.quarto-title-block .description { color: $muted; font-size: 1.05rem; margin-top: 0.4rem; }
+#title-block-header { margin-bottom: 1.5rem; }
+#title-block-header::after { content: ""; display: block; width: 44px; height: 3px; background: $accent; margin-top: 1.6rem; }
+
+h1, h2, h3, .title { font-weight: 400 !important; }
+h2 { font-size: 1.6rem; letter-spacing: -0.02em; margin-top: 2.8rem; margin-bottom: 0.6rem; padding-bottom: 0.5rem; border-bottom: 1px solid $line; }
+h3 { font-size: 1.2rem; margin-top: 1.8rem; }
+
+// --- Papers -------------------------------------------------------------------------------------------
+.pub { padding: 0.85rem 0; margin: 0; }
+.pub p { margin: 0; }
+.pub .pub-title, .pub .pub-title a { display: block; font-weight: 600; line-height: 1.4; }
+.pub .pub-title a { display: inline; }
+.pub .pub-authors { display: block; color: $muted; }
+.pub .pub-meta { display: block; color: $muted; font-size: 0.92rem; }
+.pub .pub-links { display: block; font-size: 0.9rem; margin-top: 0.2rem; }
+.pub .pub-links a + a::before { content: "·"; display: inline-block; color: $muted; margin: 0 0.5rem; text-decoration: none; }
+.plain-list ul { list-style: none; padding: 0; }
+.plain-list ul > li { padding: 0.75rem 0; border-bottom: 1px solid $line; }
+
+// --- Plain link buttons (Data, CV pages) ------------------------------------------------------------------
+.btn-row { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.2rem 0; }
+.btn-geodep {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0.5rem 1.1rem;
+  background: $tile; border: 1px solid transparent; color: $ink; text-decoration: none; font-size: 0.94rem; font-weight: 500;
+  transition: background .15s, color .15s, border-color .15s;
+  &:hover { background: #fff; color: $accent; border-color: $accent; text-decoration: none; }
+}
+
+// --- Home ------------------------------------------------------------------------------------------------
+// Home: the top menu stays (links on the right), without the small name or the bottom rule
+body.home .navbar { border-bottom: 0; }
+body.home .navbar-brand .navbar-title { visibility: hidden; }
+.navbar .navbar-search, .navbar #quarto-search { display: none; }
+body.home .quarto-title-block { display: none; }
+body.home main.content { max-width: none !important; }
+.home-page { width: min(100% - 96px, #{$wrap}); margin: 0 auto; }
+
+.intro { display: grid; grid-template-columns: 1.6fr 1fr; align-items: center; gap: 64px; padding: 16px 0 36px; }
+.intro .name { font: 400 clamp(2.4rem, 4.6vw, 3.6rem)/1.05 $headings-font-family; letter-spacing: -0.04em; margin: 0 0 18px; color: $ink; white-space: nowrap; }
+.intro .role { font-size: 1.125rem; line-height: 1.6; color: $muted; margin: 0; }
+.rule { width: 44px; height: 3px; background: $accent; margin: 24px 0; }
+.intro .bio { font-size: 1rem; max-width: 34rem; margin: 0 0 28px; }
+.contact-label { color: $muted; font-size: 0.875rem; font-weight: 500; margin: 0 0 8px; }
+.email { text-decoration: none; border-bottom: 1px solid #C6C6C8; padding-bottom: 4px; &:hover { border-color: $accent; } }
+.intro figure { margin: 0; justify-self: end; width: 100%; max-width: 290px; }
+.intro .portrait { display: block; width: 100%; height: auto; }
+
+.news { border-top: 1px solid $line; padding: 20px 0 28px; }
+.news .label { color: $muted; font-size: 0.875rem; font-weight: 500; margin: 0 0 6px; }
+.news ul { list-style: none; padding: 0; margin: 0; }
+.news li { padding: 3px 0; color: $muted; }
+.news li a { color: $ink; }
+
+@media (max-width: 760px) {
+  .home-page { width: min(100% - 48px, 560px); }
+  .intro { grid-template-columns: 1fr; gap: 32px; padding: 40px 0; }
+  .intro .name { font-size: clamp(2.2rem, 10vw, 3.2rem); white-space: normal; }
+  .rule { margin: 24px 0; }
+  .intro figure { justify-self: start; max-width: 200px; order: -1; }
+}
+@media (prefers-reduced-motion: reduce) { .btn-geodep { transition: none; } }
+
+// --- GeoDep map ------------------------------------------------------------------------------------------
+.geodep-map { position: relative; }
+.geodep-map .map-title { font-weight: 600; font-size: 0.95rem; margin-bottom: 0.6rem; }
+.geodep-map svg { width: 100%; height: auto; display: block; }
+.geodep-map path.country { stroke: #fff; stroke-width: 0.6; vector-effect: non-scaling-stroke; cursor: default; }
+.geodep-map path.country.hl { stroke: $ink; stroke-width: 1.2; }
+.geodep-map path.country:focus { outline: none; stroke: $ink; stroke-width: 1.4; }
+.geodep-map .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.9rem; font-size: 0.8rem; color: $muted; margin-top: 0.6rem; }
+.geodep-map .legend .key { display: inline-flex; align-items: center; gap: 0.3rem; }
+.geodep-map .legend .key i { display: inline-block; width: 14px; height: 10px; }
+.geodep-map .source { font-size: 0.78rem; color: $muted; margin-top: 0.6rem; line-height: 1.45; }
+.geodep-map .source a { color: inherit; }
+.geodep-tip {
+  position: absolute; pointer-events: none; z-index: 10; min-width: 11rem;
+  background: #fff; border: 1px solid $line; padding: 0.5rem 0.7rem;
+  font-size: 0.82rem; line-height: 1.4;
+  b { font-weight: 600; }
+}
+
+// --- GeoDep page ------------------------------------------------------------------------------------
+.map-note { display: block; font-size: 0.9rem; color: $muted; margin-top: 1rem; }
+
+// --- Footer ----------------------------------------------------------------------------------------------
+.nav-footer { border-top: 1px solid $line; font-size: 0.85rem; }
+.nav-footer a { color: inherit; }

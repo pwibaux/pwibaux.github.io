@@ -1,0 +1,66 @@
+---
+title: "GeoDep"
+description: "A database of trade dependencies for 200 countries, with Kévin Lefebvre."
+---
+
+<!-- Content from GeoDep/DT_2026/trade_dependencies_geodep.qmd (Methodology, GeoDep database) and
+     _variables.yml (IFE WP 2026-16). Update if the WP is revised.
+     Links to the paper and the Explorer are grouped in the last section only (user request). -->
+
+Which products and trading partners does a country depend on? GeoDep identifies the import and export dependencies of every country, product by product, from trade data alone, so that dependencies are comparable across countries and partners.
+
+<div id="geodep-map" class="geodep-map">
+<noscript><p><img src="assets/img/geodep_map.png" alt="World map of the share of imported HS6 products that are dependent, by country, 2024." width="2400" height="1240" style="width:100%;height:auto"></p></noscript>
+</div>
+
+<script src="assets/geodep_map_data.js" defer></script>
+<script src="assets/geodep-map.js" defer></script>
+
+[Hover over or tab to a country to see its numbers.]{.map-note}
+
+## The data
+
+- **Source.** BACI bilateral trade flows (IFE-CEPII), HS 2022 revision, version V202601.
+- **Coverage.** 200 countries and 5,585 HS6 products, in 2024. The EU is treated as one economy (EU27): intra-EU trade is excluded.
+
+### Import dependencies
+
+A product is an import dependency for a country when it meets four criteria at the same time:
+
+1. **Import concentration.** The country buys the product from few suppliers: the Herfindahl-Hirschman index (HHI) of its imports across origins is above 0.4.
+2. **World export concentration.** Alternative suppliers are scarce: the HHI of world exports of the product is above 0.4.
+3. **Non-substitutability.** The country imports more of the product than it exports, so it could not replace its imports by keeping its exports at home.
+4. **Persistence.** Criteria 1 to 3 hold in 2024 and in at least one of the two previous years.
+
+GeoDep reports each criterion, the main supplier of every product and a dependency indicator.
+
+### Export dependencies
+
+Export dependencies are defined in the same way, from the side of an exporter that would lose a market: the country sells the product to few destinations, world demand is concentrated, the country exports more than it imports, and these conditions persist.
+
+### Strategic sectors
+
+Products are flagged as strategic in five sectors, using existing lists at the HS6 level (a product can belong to several):
+
+- dual-use goods (EU list);
+- agrifood and fertilisers;
+- critical raw materials (UNCTAD);
+- health;
+- energy (Energy Charter Treaty).
+
+## Main findings
+
+- **Dependencies are limited.** In half of the countries, they account for at most 9.7% of imported products (8.2% in value) and 0.6% of exported products.
+- **Their origins are concentrated.** For the median importer, China is the main supplier of 48% of dependent products, against 29% of all imported products. China itself has far fewer import dependencies than the other major economies.
+- **Strategic products are no more often dependent than other products**, because their world supply is less concentrated.
+
+## Paper and data
+
+**Kévin Lefebvre and Pauline Wibaux**, "GeoDep: a database of trade dependencies", IFE Working Paper No. 2026-16, December 2026.
+
+The GeoDep Explorer shows the map for imports or exports, in number or in value, and by strategic sector. It lists, for any country, the partners and products it depends on. Maps, charts and data can be downloaded.
+
+::: {.btn-row}
+[Working paper (PDF)](https://ife.eco/ofce/wp/2026/16/v0/OFCEWP2026-16.pdf){.btn-geodep}
+[GeoDep Explorer →](https://ofce.shinyapps.io/geodep/){.btn-geodep}
+:::
