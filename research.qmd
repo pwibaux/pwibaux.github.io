@@ -18,8 +18,8 @@ description: "Work in progress, working papers and publications."
      Only extra resources (GeoDep Explorer, VoxEU column) get their own line below. -->
 
 ::: {.pub}
-[[Trade policy cooperation under the World Trade Organisation, 1995-2019](https://citp.ac.uk/publications/trade-policy-cooperation-under-the-world-trade-organisation-1995-2019)]{.pub-title} [with Meredith Crowley]{.pub-authors}
-[[CITP Working Paper No. 048](https://citp.ac.uk/wp-content/uploads/2026_Trade-Policy-Cooperation-under-the-World-Trade-Organisation-1995-2019_CITP_WP48.pdf), December 2026]{.pub-meta}
+[[Trade policy cooperation under the World Trade Organisation, 1995-2019](https://ife.eco/ofce/wp/2026/17/v0/)]{.pub-title} [with Meredith Crowley]{.pub-authors}
+[[IFE Working Paper No. 2026-17](https://ife.eco/ofce/wp/2026/17/v0/), December 2026; [CITP Working Paper No. 048](https://citp.ac.uk/wp-content/uploads/2026_Trade-Policy-Cooperation-under-the-World-Trade-Organisation-1995-2019_CITP_WP48.pdf)]{.pub-meta}
 :::
 
 ::: {.pub}

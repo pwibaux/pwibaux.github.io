@@ -1,6 +1,6 @@
 // CV of Pauline Wibaux. Build:  quarto typst compile cv/cv_wibaux.typ files/cv_wibaux.pdf
 // Content: the former CV (Google Drive PDF, 2026) plus the items added on the website since
-// (CITP WP 048, GeoDep IFE WP 2026-16, Cahiers français 2026, IFE blog 2026).
+// (IFE WP 2026-17, CITP WP 048, GeoDep IFE WP 2026-16, Cahiers français 2026, IFE blog 2026).
 
 // Black and sober (LaTeX look), after the reference CV the user gave (isabellemejean.com).
 
@@ -86,7 +86,7 @@
 // --- Research ---------------------------------------------------------------------------
 #section[Research]
 #sub[Working papers]
-#item[_Trade policy cooperation under the World Trade Organisation, 1995–2019_, with Meredith Crowley. CITP Working Paper No. 048, 2026.]
+#item[#link("https://ife.eco/ofce/wp/2026/17/v0/")[_Trade policy cooperation under the World Trade Organisation, 1995–2019_], with Meredith Crowley. IFE Working Paper No. 2026-17; CITP Working Paper No. 048, 2026.]
 #item[_GeoDep: a database of trade dependencies_, with Kévin Lefebvre. IFE Working Paper No. 2026-16, 2026. Interactive explorer: #link("https://ofce.shinyapps.io/geodep/")[ofce.shinyapps.io/geodep].]
 #item[_Retaliation through temporary trade barriers_, with Davide Furceri, Jonathan Ostry and Chris Papageorgiou. IMF Working Paper No. 2023/099; CEPR Discussion Paper No. 17853; CEPII Working Paper No. 2023-08.]
 

@@ -24,7 +24,7 @@ body-classes: home
   <section class="news">
     <p class="label">New</p>
     <ul>
-      <li><a href="https://citp.ac.uk/publications/trade-policy-cooperation-under-the-world-trade-organisation-1995-2019">Trade policy cooperation under the World Trade Organisation, 1995-2019</a>, with Meredith Crowley. CITP Working Paper No. 048, December 2026.</li>
+      <li><a href="https://ife.eco/ofce/wp/2026/17/v0/">Trade policy cooperation under the World Trade Organisation, 1995-2019</a>, with Meredith Crowley. IFE Working Paper No. 2026-17; <a href="https://citp.ac.uk/publications/trade-policy-cooperation-under-the-world-trade-organisation-1995-2019">CITP Working Paper No. 048</a>, December 2026.</li>
       <li><a href="geodep.html">GeoDep: a database of trade dependencies</a>, with Kévin Lefebvre. IFE Working Paper No. 2026-16, with an <a href="https://ofce.shinyapps.io/geodep/">interactive explorer</a>.</li>
     </ul>
   </section>
