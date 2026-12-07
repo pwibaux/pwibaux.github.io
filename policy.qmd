@@ -15,32 +15,27 @@ description: "Policy briefs, blogs and book chapters."
 
 ::: {.pub}
 [Quelle stratégie pour l'Union européenne face au protectionnisme américain ?]{.pub-title} [with Antoine Bouët, Lionel Fontagné, Houssein Guimbard and Yu Zheng]{.pub-authors}
-[CEPII Policy Brief No. 2025-51, 2025]{.pub-meta}
-[[CEPII](https://www.cepii.fr/CEPII/fr/publications/pb/abstract.asp?NoDoc=14659)]{.pub-links}
+[[CEPII Policy Brief No. 2025-51, 2025](https://www.cepii.fr/CEPII/fr/publications/pb/abstract.asp?NoDoc=14659)]{.pub-meta}
 :::
 
 ::: {.pub}
 [Trade dependencies: while China is in a dominant position, the European Union is not without advantages]{.pub-title}
-[La Lettre du CEPII No. 452, February 2025]{.pub-meta}
-[[CEPII](https://www.cepii.fr/CEPII/en/publications/lettre/abstract.asp?NoDoc=14408)]{.pub-links}
+[[La Lettre du CEPII No. 452, February 2025](https://www.cepii.fr/CEPII/en/publications/lettre/abstract.asp?NoDoc=14408)]{.pub-meta}
 :::
 
 ::: {.pub}
 [Import dependencies: where does the EU stand?]{.pub-title} [with Kévin Lefebvre]{.pub-authors}
-[CEPII Policy Brief No. 47, September 2024]{.pub-meta}
-[[CEPII](https://www.cepii.fr/CEPII/fr/publications/pb/abstract.asp?NoDoc=14223)]{.pub-links}
+[[CEPII Policy Brief No. 47, September 2024](https://www.cepii.fr/CEPII/fr/publications/pb/abstract.asp?NoDoc=14223)]{.pub-meta}
 :::
 
 ::: {.pub}
 [Will the Chinese auto export boom transform into local production in Europe?]{.pub-title} [with Thierry Mayer and Vincent Vicard]{.pub-authors}
-[CEPII Policy Brief No. 2024-45, 2024]{.pub-meta}
-[[CEPII](https://www.cepii.fr/CEPII/fr/publications/pb/abstract.asp?NoDoc=14179)]{.pub-links}
+[[CEPII Policy Brief No. 2024-45, 2024](https://www.cepii.fr/CEPII/fr/publications/pb/abstract.asp?NoDoc=14179)]{.pub-meta}
 :::
 
 ::: {.pub}
 [EU strategic dependencies: a long view]{.pub-title} [with Vincent Vicard]{.pub-authors}
-[CEPII Policy Brief No. 41, June 2023]{.pub-meta}
-[[CEPII](http://www.cepii.fr/CEPII/fr/publications/pb/abstract.asp?NoDoc=13825)]{.pub-links}
+[[CEPII Policy Brief No. 41, June 2023](http://www.cepii.fr/CEPII/fr/publications/pb/abstract.asp?NoDoc=13825)]{.pub-meta}
 :::
 
 ## Book chapters

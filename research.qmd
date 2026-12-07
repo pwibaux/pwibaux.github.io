@@ -18,35 +18,35 @@ description: "Work in progress, working papers and publications."
      Only extra resources (GeoDep Explorer, VoxEU column) get their own line below. -->
 
 ::: {.pub}
-[[Trade policy cooperation under the World Trade Organisation, 1995-2019](https://ife.eco/ofce/wp/2026/17/v0/)]{.pub-title} [with Meredith Crowley]{.pub-authors}
+[Trade policy cooperation under the World Trade Organisation, 1995-2019]{.pub-title} [with Meredith Crowley]{.pub-authors}
 [[IFE Working Paper No. 2026-17](https://ife.eco/ofce/wp/2026/17/v0/), December 2026; [CITP Working Paper No. 048](https://citp.ac.uk/wp-content/uploads/2026_Trade-Policy-Cooperation-under-the-World-Trade-Organisation-1995-2019_CITP_WP48.pdf)]{.pub-meta}
 :::
 
 ::: {.pub}
-[[GeoDep: a database of trade dependencies](geodep.qmd)]{.pub-title} [with Kévin Lefebvre]{.pub-authors}
+[GeoDep: a database of trade dependencies]{.pub-title} [with Kévin Lefebvre]{.pub-authors}
 [[IFE Working Paper No. 2026-16](https://ife.eco/ofce/wp/2026/16/v0/OFCEWP2026-16.pdf), 2026]{.pub-meta}
 [[GeoDep Explorer](https://ofce.shinyapps.io/geodep/)]{.pub-links}
 :::
 
 ::: {.pub}
-[[Retaliation through temporary trade barriers](https://www.imf.org/en/Publications/WP/Issues/2023/05/12/Retaliation-through-Temporary-Trade-Barriers-533312)]{.pub-title} [with Davide Furceri, Jonathan Ostry and Chris Papageorgiou]{.pub-authors}
+[Retaliation through temporary trade barriers]{.pub-title} [with Davide Furceri, Jonathan Ostry and Chris Papageorgiou]{.pub-authors}
 [[IMF Working Paper No. 2023/099](https://www.imf.org/en/Publications/WP/Issues/2023/05/12/Retaliation-through-Temporary-Trade-Barriers-533312); [CEPR Discussion Paper No. 17853](https://cepr.org/publications/dp17853); [CEPII Working Paper No. 2023-08](http://www.cepii.fr/CEPII/fr/publications/wp/abstract.asp?NoDoc=13731)]{.pub-meta}
 :::
 
 ## Publications
 
 ::: {.pub}
-[[Pandemic disruptions in global supply chains: evidence on trade values and prices from French firms](http://doi.org/10.1111/caje.70082)]{.pub-title} [with Mariya Brussevich and Chris Papageorgiou]{.pub-authors}
+[Pandemic disruptions in global supply chains: evidence on trade values and prices from French firms]{.pub-title} [with Mariya Brussevich and Chris Papageorgiou]{.pub-authors}
 [[*Canadian Journal of Economics*, 59(3), 2026, pp. 1039–1071](http://doi.org/10.1111/caje.70082). Earlier version: [IMF Working Paper No. 2022/081](https://www.imf.org/en/Publications/WP/Issues/2022/05/06/Trade-and-the-COVID-19-Pandemic-Lessons-from-French-Firms-515682)]{.pub-meta}
 :::
 
 ::: {.pub}
-[[Retaliatory temporary trade barriers: new facts and patterns](https://www.sciencedirect.com/science/article/pii/S0161893821000387)]{.pub-title} [with Davide Furceri, Jonathan Ostry and Chris Papageorgiou]{.pub-authors}
+[Retaliatory temporary trade barriers: new facts and patterns]{.pub-title} [with Davide Furceri, Jonathan Ostry and Chris Papageorgiou]{.pub-authors}
 [[*Journal of Policy Modeling*, 2021](https://www.sciencedirect.com/science/article/pii/S0161893821000387)]{.pub-meta}
 :::
 
 ::: {.pub}
-[[Trade and currency weapons](https://onlinelibrary.wiley.com/doi/abs/10.1111/roie.12517)]{.pub-title} [with Agnès Bénassy-Quéré and Matthieu Bussière]{.pub-authors}
+[Trade and currency weapons]{.pub-title} [with Agnès Bénassy-Quéré and Matthieu Bussière]{.pub-authors}
 [[*Review of International Economics*, 2021](https://onlinelibrary.wiley.com/doi/abs/10.1111/roie.12517). Earlier versions: [CEPII Working Paper No. 2018-08](http://www.cepii.fr/CEPII/fr/publications/wp/abstract.asp?NoDoc=11442); [CESifo Working Paper No. 7112](https://www.cesifo-group.de/ifoHome/publications/docbase/DocBase_Content/WP/WP-CESifo_Working_Papers/wp-cesifo-2018/wp-cesifo-2018-06/12012018007112.html)]{.pub-meta}
 [[VoxEU column](https://voxeu.org/article/trade-and-currency-weapons)]{.pub-links}
 :::
