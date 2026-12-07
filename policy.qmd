@@ -9,8 +9,7 @@ description: "Policy briefs, blogs and book chapters."
 
 ::: {.pub}
 [Qui dépend de qui, et pour quels produits ? La nouvelle base GeoDep est en ligne]{.pub-title} [with Kévin Lefebvre]{.pub-authors}
-[IFE blog, December 2026]{.pub-meta}
-[[IFE](https://ife.eco/ofce/blog2024/fr/2026/20261204_KLPW/)]{.pub-links}
+[[IFE blog, December 2026](https://ife.eco/ofce/blog2024/fr/2026/20261204_KLPW/)]{.pub-meta}
 :::
 
 ::: {.pub}
