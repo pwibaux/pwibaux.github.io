@@ -44,5 +44,5 @@ quarto typst compile cv/cv_wibaux.typ files/cv_wibaux.pdf   # build the CV
 - Links: add Google Scholar, RePEc and LinkedIn/Bluesky to `.links` in `index.qmd` once known.
 - Affiliation line and bio: confirm the wording ("IFE (CEPII) · Sciences Po").
 - CV: a new CV is in `cv/cv_wibaux.typ` (Typst, same style as the site), built to `files/cv_wibaux.pdf` (`quarto typst compile cv/cv_wibaux.typ files/cv_wibaux.pdf`). It contains everything from the old Google Drive CV plus the items added on the site since.
-- URL chosen: https://pwibaux.github.io (repository `pwibaux.github.io`; `pwibaux` is the git user name, to confirm as the GitHub username). It is also in the CV header.
+- URL chosen: https://pwibaux.github.io (repository `pwibaux.github.io`, GitHub account `pwibaux`, confirmed live on 2026-12-08). It is also in the CV header.
 - Old Google Site: once the new site is live, add a link to it or unpublish the old site.

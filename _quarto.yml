@@ -9,6 +9,7 @@ project:
     - "!cv.qmd"     # the CV tab downloads files/cv_wibaux.pdf directly
   resources:
     - files/
+    - google929142dd7175a6a5.html   # Google Search Console verification: keep
 
 website:
   title: "Pauline Wibaux"
